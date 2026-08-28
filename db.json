@@ -1,0 +1,759 @@
+{
+  "productCategories": [
+    "Fruits",
+    "Vegetables",
+    "Milk-Cream"
+  ],
+  "products": [
+    {
+      "id": 1,
+      "title": "wonderfulbali-soursop",
+      "price": 109.95,
+      "discount": 10,
+      "description": "Your perfect pack for everyday use and walks in the forest. Stash your laptop (up to 15 inches) in the padded sleeve, your everyday",
+      "category": "Fruits",
+      "image": "https://i.ibb.co/My5TZmmV/wonderfulbali-soursop-6782765-1920.jpg",
+      "stock": 20
+    },
+    {
+      "id": 2,
+      "title": "varintorn-dragon-fruit",
+      "price": 22.3,
+      "discount": 10,
+      "description": "Slim-fitting style, contrast raglan long sleeve, three-button henley placket, light weight & soft fabric for breathable and comfortable wearing. And Solid stitched shirts with round neck made for durability and a great fit for casual fashion wear and diehard baseball fans. The Henley style round neckline includes a three-button placket.",
+      "category": "Fruits",
+      "image": "https://i.ibb.co/Gf7R4tSN/varintorn-dragon-fruit-2121292-1920.jpg",
+      "stock": 30
+    },
+    {
+      "id": 3,
+      "title": "couleur-apricots",
+      "price": 55.99,
+      "discount": 10,
+      "description": "great outerwear jackets for Spring/Autumn/Winter, suitable for many occasions, such as working, hiking, camping, mountain/rock climbing, cycling, traveling or other outdoors. Good gift choice for you or your family member. A warm hearted love to Father, husband or son in this thanksgiving or Christmas Day.",
+      "category": "Fruits",
+      "image": "https://i.ibb.co/HfCrF8tH/couleur-apricots-2523272-1920.jpg",
+      "stock": 20
+    },
+    {
+      "id": 4,
+      "title": "iwaro-avocado",
+      "price": 15.99,
+      "discount": 10,
+      "description": "The color could be slightly different between on the screen and in practice. / Please note that body builds vary by person, therefore, detailed size information should be reviewed below on the product description.",
+      "category": "Fruits",
+      "image": "https://i.ibb.co/MyvRKV1N/iwaro-avocado-2351191-1920.jpg",
+      "stock": 3
+    },
+    {
+      "id": 5,
+      "title": "stocksnap-bananas",
+      "price": 695,
+      "discount": 10,
+      "description": "From our Legends Collection, the Naga was inspired by the mythical water dragon that protects the ocean's pearl. Wear facing inward to be bestowed with love and abundance, or outward for protection.",
+      "category": "Fruits",
+      "image": "https://i.ibb.co/twVNdRN4/stocksnap-bananas-698608-1920.jpg",
+      "stock": 13
+    },
+    {
+      "id": 6,
+      "title": "stephaniealbert-blueberry ",
+      "price": 168,
+      "discount": 10,
+      "description": "Satisfaction Guaranteed. Return or exchange any order within 30 days.Designed and sold by Hafeez Center in the United States. Satisfaction Guaranteed. Return or exchange any order within 30 days.",
+      "category": "Fruits",
+      "image": "https://i.ibb.co/nM88hJgz/stephaniealbert-blueberry-3357568-1920.jpg",
+      "stock": 3
+    },
+    {
+      "id": 7,
+      "title": "analogicus-pear",
+      "price": 9.99,
+      "discount": 10,
+      "description": "Classic Created Wedding Engagement Solitaire Diamond Promise Ring for Her. Gifts to spoil your love more for Engagement, Wedding, Anniversary, Valentine's Day...",
+      "category": "Fruits",
+      "image": "https://i.ibb.co/hFZy4prj/analogicus-pear-3519397-1920.jpg",
+      "stock": 15
+    },
+    {
+      "id": 8,
+      "title": "punkaset-watermelon",
+      "price": 10.99,
+      "discount": 10,
+      "description": "Rose Gold Plated Double Flared Tunnel Plug Earrings. Made of 316L Stainless Steel",
+      "category": "Fruits",
+      "image": "https://i.ibb.co/8gcPNHC5/punkaset-watermelon-551235-1920.jpg",
+      "stock": 5
+    },
+    {
+      "id": 9,
+      "title": "nennieinszweidrei-kumquats",
+      "price": 64,
+      "discount": 10,
+      "description": "USB 3.0 and USB 2.0 Compatibility Fast data transfers Improve PC Performance High Capacity; Compatibility Formatted NTFS for Windows 10, Windows 8.1, Windows 7; Reformatting may be required for ot",
+      "category": "Fruits",
+      "image": "https://i.ibb.co/gZdKCXZN/nennieinszweidrei-kumquats-8566508-1920.jpg",
+      "stock": 3
+    },
+    {
+      "id": 10,
+      "title": "couleur-apricots",
+      "price": 109,
+      "discount": 10,
+      "description": "Easy upgrade for faster boot up, shutdown, application load and response (As compared to 5400 RPM SATA 2.5” hard drive; Based on published specifications and internal benchmarking tests using PCMark vantage scores) Boosts burst write performance, making it ideal for typical PC workloads The perfect balance of performance and reliability Read/write speeds of up to 535MB/s/450MB/s (Based on internal testing; Performance may vary depending upon drive capacity, host device, OS and application.)",
+      "category": "Fruits",
+      "image": "https://i.ibb.co/r25gdWCw/couleur-apricots-2527193-1920.jpg",
+      "stock": 22
+    },
+    {
+      "id": 11,
+      "title": "noname-13-fruit",
+      "price": 109,
+      "discount": 10,
+      "description": "3D NAND flash are applied to deliver high transfer speeds Remarkable transfer speeds that enable faster bootup and improved overall system performance. The advanced SLC Cache Technology allows performance boost and longer lifespan 7mm slim design suitable for Ultrabooks and Ultra-slim notebooks. Supports TRIM command, Garbage Collection technology, RAID, and ECC (Error Checking & Correction) to provide the optimized performance and enhanced reliability.",
+      "category": "Fruits",
+      "image": "https://i.ibb.co/6RdjBfq7/noname-13-fruit-4637398-1920.jpg",
+      "stock": 8
+    },
+    {
+      "id": 12,
+      "title": "chiemseherin-berry",
+      "price": 114,
+      "discount": 10,
+      "description": "Expand your PS4 gaming experience, Play anywhere Fast and easy, setup Sleek design with high capacity, 3-year manufacturer's limited warranty",
+      "category": "Fruits",
+      "image": "https://i.ibb.co/Nd2Rzcb7/chiemseherin-berry-3513546-1920-1.jpg",
+      "stock": 20
+    },
+    {
+      "id": 13,
+      "title": "wolfblur-cherry",
+      "price": 599,
+      "discount": 10,
+      "description": "21. 5 inches Full HD (1920 x 1080) widescreen IPS display And Radeon free Sync technology. No compatibility for VESA Mount Refresh Rate: 75Hz - Using HDMI port Zero-frame design | ultra-thin | 4ms response time | IPS panel Aspect ratio - 16: 9. Color Supported - 16. 7 million colors. Brightness - 250 nit Tilt angle -5 degree to 15 degree. Horizontal viewing angle-178 degree. Vertical viewing angle-178 degree 75 hertz",
+      "category": "Fruits",
+      "image": "https://i.ibb.co/GfBzvGPb/wolfblur-cherry-2369275-1920.jpg",
+      "stock": 21
+    },
+    {
+      "id": 14,
+      "title": "couleur-berries",
+      "price": 999.99,
+      "discount": 10,
+      "description": "49 INCH SUPER ULTRAWIDE 32:9 CURVED GAMING MONITOR with dual 27 inch screen side by side QUANTUM DOT (QLED) TECHNOLOGY, HDR support and factory calibration provides stunningly realistic and accurate color and contrast 144HZ HIGH REFRESH RATE and 1ms ultra fast response time work to eliminate motion blur, ghosting, and reduce input lag",
+      "category": "Fruits",
+      "image": "https://i.ibb.co/G468Wjm0/couleur-berries-1493905-1920.jpg",
+      "stock": 22
+    },
+    {
+      "id": 15,
+      "title": "goranh-pear",
+      "price": 56.99,
+      "discount": 10,
+      "description": "Note:The Jackets is US standard size, Please choose size as your usual wear Material: 100% Polyester; Detachable Liner Fabric: Warm Fleece. Detachable Functional Liner: Skin Friendly, Lightweigt and Warm.Stand Collar Liner jacket, keep you warm in cold weather. Zippered Pockets: 2 Zippered Hand Pockets, 2 Zippered Pockets on Chest (enough to keep cards or keys)and 1 Hidden Pocket Inside.Zippered Hand Pockets and Hidden Pocket keep your things secure. Humanized Design: Adjustable and Detachable Hood and Adjustable cuff to prevent the wind and water,for a comfortable fit. 3 in 1 Detachable Design provide more convenience, you can separate the coat and inner as needed, or wear it together. It is suitable for different season and help you adapt to different climates",
+      "category": "Fruits",
+      "image": "https://i.ibb.co/hFfxpbDD/goranh-pear-7360921-1920.jpg",
+      "stock": 23
+    },
+    {
+      "id": 16,
+      "title": "robsonmelo-healthy",
+      "price": 29.95,
+      "discount": 10,
+      "description": "100% POLYURETHANE(shell) 100% POLYESTER(lining) 75% POLYESTER 25% COTTON (SWEATER), Faux leather material for style and comfort / 2 pockets of front, 2-For-One Hooded denim style faux leather jacket, Button detail on waist / Detail stitching at sides, HAND WASH ONLY / DO NOT BLEACH / LINE DRY / DO NOT IRON",
+      "category": "Fruits",
+      "image": "https://i.ibb.co/tT2f89Mw/robsonmelo-healthy-5146826-1920.jpg",
+      "stock": 3
+    },
+    {
+      "id": 17,
+      "title": "daria-yakovleva-plums",
+      "price": 39.99,
+      "discount": 10,
+      "description": "Lightweight perfet for trip or casual wear---Long sleeve with hooded, adjustable drawstring waist design. Button and zipper front closure raincoat, fully stripes Lined and The Raincoat has 2 side pockets are a good size to hold all kinds of things, it covers the hips, and the hood is generous but doesn't overdo it.Attached Cotton Lined Hood with Adjustable Drawstrings give it a real styled look.",
+      "category": "Fruits",
+      "image": "https://i.ibb.co/sv9g8tWh/daria-yakovleva-plums-1898196-1920.jpg",
+      "stock": 25
+    },
+    {
+      "id": 18,
+      "title": "der-mentor-strawberry",
+      "price": 9.85,
+      "discount": 10,
+      "description": "95% RAYON 5% SPANDEX, Made in USA or Imported, Do Not Bleach, Lightweight fabric with great stretch for comfort, Ribbed on sleeves and neckline / Double stitching on bottom hem",
+      "category": "Fruits",
+      "image": "https://i.ibb.co/LdY0ctnx/der-mentor-strawberry-7224875-1920.jpg",
+      "stock": 26
+    },
+    {
+      "id": 19,
+      "title": "hbieser-chestnut",
+      "price": 7.95,
+      "discount": 10,
+      "description": "100% Polyester, Machine wash, 100% cationic polyester interlock, Machine Wash & Pre Shrunk for a Great Fit, Lightweight, roomy and highly breathable with moisture wicking fabric which helps to keep moisture away, Soft Lightweight Fabric with comfortable V-neck collar and a slimmer fit, delivers a sleek, more feminine silhouette and Added Comfort",
+      "category": "Fruits",
+      "image": "https://i.ibb.co/93dtLLXy/hbieser-chestnut-4460384-1920.jpg",
+      "stock": 27
+    },
+    {
+      "id": 20,
+      "title": "engin-akyurt-grapefruits",
+      "price": 12.99,
+      "discount": 10,
+      "description": "95%Cotton,5%Spandex, Features: Casual, Short Sleeve, Letter Print,V-Neck,Fashion Tees, The fabric is soft and has some stretch., Occasion: Casual/Office/Beach/School/Home/Street. Season: Spring,Summer,Autumn,Winter.",
+      "category": "Fruits",
+      "image": "https://i.ibb.co/NdfLXPC2/engin-akyurt-grapefruits-1792233-1920.jpg",
+      "stock": 28
+    },
+    {
+      "id": 21,
+      "title": "buntysmum-celery",
+      "description": "The Essence Mascara Lash Princess is a popular mascara known for its volumizing and lengthening effects. Achieve dramatic lashes with this long-lasting and cruelty-free formula.",
+      "category": "Vegetables",
+      "price": 9.99,
+      "discount": 10.48,
+      "stock": 99,
+      "image": "https://i.ibb.co/hFvJVSJW/buntysmum-celery-3410302-1920.png"
+    },
+    {
+      "id": 22,
+      "title": "bazela-vegetable",
+      "description": "The Eyeshadow Palette with Mirror offers a versatile range of eyeshadow shades for creating stunning eye looks. With a built-in mirror, it's convenient for on-the-go makeup application.",
+      "category": "Vegetables",
+      "price": 19.99,
+      "discount": 18.19,
+      "stock": 34,
+      "image": "https://i.ibb.co/MDHNhcgt/bazela-vegetable-7270551-1920.jpg"
+    },
+    {
+      "id": 23,
+      "title": "stevepb-zucchini",
+      "description": "The Powder Canister is a finely milled setting powder designed to set makeup and control shine. With a lightweight and translucent formula, it provides a smooth and matte finish.",
+      "category": "Vegetables",
+      "price": 14.99,
+      "discount": 9.84,
+      "stock": 89,
+      "image": "https://i.ibb.co/6RWQd8Y6/stevepb-zucchini-572542-1920.jpg"
+    },
+    {
+      "id": 24,
+      "title": "cocoparisienne-beans",
+      "description": "The Red Lipstick is a classic and bold choice for adding a pop of color to your lips. With a creamy and pigmented formula, it provides a vibrant and long-lasting finish.",
+      "category": "Vegetables",
+      "price": 12.99,
+      "discount": 12.16,
+      "stock": 91,
+      "image": "https://i.ibb.co/CsmpmMJB/cocoparisienne-beans-386423-1920.jpg"
+    },
+    {
+      "id": 25,
+      "title": "chives-Vegetables",
+      "description": "The Red Nail Polish offers a rich and glossy red hue for vibrant and polished nails. With a quick-drying formula, it provides a salon-quality finish at home.",
+      "category": "Vegetables",
+      "price": 8.99,
+      "discount": 11.44,
+      "stock": 79,
+      "image": "https://i.ibb.co/nMsXj3YF/0815sch-chives-8231068-1920.jpg"
+    },
+    {
+      "id": 26,
+      "title": "ignartonosbg-corn",
+      "description": "CK One by Calvin Klein is a classic unisex fragrance, known for its fresh and clean scent. It's a versatile fragrance suitable for everyday wear.",
+      "category": "Vegetables",
+      "price": 49.99,
+      "discount": 1.89,
+      "stock": 29,
+      "image": "https://i.ibb.co/vxSCpQJW/ignartonosbg-corn-9757541-1920.jpg"
+    },
+    {
+      "id": 27,
+      "title": "jensphotography-pumpkin",
+      "description": "Coco Noir by Chanel is an elegant and mysterious fragrance, featuring notes of grapefruit, rose, and sandalwood. Perfect for evening occasions.",
+      "category": "Vegetables",
+      "price": 129.99,
+      "discount": 16.51,
+      "stock": 58,
+      "image": "https://i.ibb.co/qMkmCv2L/jensphotography-pumpkin-7496159-1920.jpg"
+    },
+    {
+      "id": 28,
+      "title": "leoneoboy-frozen-beans",
+      "description": "J'adore by Dior is a luxurious and floral fragrance, known for its blend of ylang-ylang, rose, and jasmine. It embodies femininity and sophistication.",
+      "category": "Vegetables",
+      "price": 89.99,
+      "discount": 14.72,
+      "stock": 98,
+      "image": "https://i.ibb.co/N6PCsNq1/leoneoboy-frozen-beans-1827070-1920.jpg"
+    },
+    {
+      "id": 29,
+      "title": "couleur-beetroot",
+      "description": "Dolce Shine by Dolce & Gabbana is a vibrant and fruity fragrance, featuring notes of mango, jasmine, and blonde woods. It's a joyful and youthful scent.",
+      "category": "Vegetables",
+      "price": 69.99,
+      "discount": 0.62,
+      "stock": 4,
+      "image": "https://i.ibb.co/RG2c3gHL/couleur-beetroot-3440339-1920.jpg"
+    },
+    {
+      "id": 30,
+      "title": "jackmac34-radish",
+      "description": "Gucci Bloom by Gucci is a floral and captivating fragrance, with notes of tuberose, jasmine, and Rangoon creeper. It's a modern and romantic scent.",
+      "category": "Vegetables",
+      "price": 79.99,
+      "discount": 14.39,
+      "stock": 91,
+      "image": "https://i.ibb.co/1Y2pT3PJ/jackmac34-radish-1141477-1920.jpg"
+    },
+    {
+      "id": 31,
+      "title": "krzys16-cucumbers",
+      "description": "The Annibale Colombo Bed is a luxurious and elegant bed frame, crafted with high-quality materials for a comfortable and stylish bedroom.",
+      "category": "Vegetables",
+      "price": 1899.99,
+      "discount": 8.57,
+      "stock": 88,
+      "image": "https://i.ibb.co/r2N3xH78/krzys16-cucumbers-849269-1920.jpg"
+    },
+    {
+      "id": 32,
+      "title": "couleur-corn",
+      "description": "The Annibale Colombo Sofa is a sophisticated and comfortable seating option, featuring exquisite design and premium upholstery for your living room.",
+      "category": "Vegetables",
+      "price": 2499.99,
+      "discount": 14.4,
+      "stock": 60,
+      "image": "https://i.ibb.co/0VQv2Mb3/couleur-corn-1690387-1920.jpg"
+    },
+    {
+      "id": 33,
+      "title": "congerdesign-mushrooms",
+      "description": "The Bedside Table in African Cherry is a stylish and functional addition to your bedroom, providing convenient storage space and a touch of elegance.",
+      "category": "Vegetables",
+      "price": 299.99,
+      "discount": 19.09,
+      "stock": 64,
+      "image": "https://i.ibb.co/TFKqWd5/congerdesign-mushrooms-8618284-1920.jpg"
+    },
+    {
+      "id": 34,
+      "title": "matthiasboeckel-cauliflower",
+      "description": "The Knoll Saarinen Executive Conference Chair is a modern and ergonomic chair, perfect for your office or conference room with its timeless design.",
+      "category": "Vegetables",
+      "price": 499.99,
+      "discount": 2.01,
+      "stock": 26,
+      "image": "https://i.ibb.co/7JHW1GQ2/matthiasboeckel-cauliflower-6993499-1920.jpg"
+    },
+    {
+      "id": 35,
+      "title": "luow-vegetable",
+      "description": "The Wooden Bathroom Sink with Mirror is a unique and stylish addition to your bathroom, featuring a wooden sink countertop and a matching mirror.",
+      "category": "Vegetables",
+      "price": 799.99,
+      "discount": 8.8,
+      "stock": 7,
+      "image": "https://i.ibb.co/wFGRdzv1/luow-vegetable-4357039-1920.jpg"
+    },
+    {
+      "id": 36,
+      "title": "jackmac34-garlic",
+      "description": "Fresh and crisp apples, perfect for snacking or incorporating into various recipes.",
+      "category": "Vegetables",
+      "price": 1.99,
+      "discount": 12.62,
+      "stock": 8,
+      "image": "https://i.ibb.co/0y1HWZgb/jackmac34-garlic-2097759-1920.jpg"
+    },
+    {
+      "id": 37,
+      "title": "dfespi-fruit",
+      "description": "High-quality beef steak, great for grilling or cooking to your preferred level of doneness.",
+      "category": "Vegetables",
+      "price": 12.99,
+      "discount": 9.61,
+      "stock": 86,
+      "image": "https://i.ibb.co/nNVmj8Qj/dfespi-fruit-210106-1920.jpg"
+    },
+    {
+      "id": 38,
+      "title": "hans-red-onions",
+      "description": "Nutritious cat food formulated to meet the dietary needs of your feline friend.",
+      "category": "Vegetables",
+      "price": 8.99,
+      "discount": 9.58,
+      "stock": 46,
+      "image": "https://i.ibb.co/21GF0kx8/hans-red-vegetable-onions-499066-1920.jpg"
+    },
+    {
+      "id": 39,
+      "title": "congerdesign-beetroot",
+      "description": "Fresh and tender chicken meat, suitable for various culinary preparations.",
+      "category": "Vegetables",
+      "price": 9.99,
+      "discount": 13.7,
+      "stock": 97,
+      "image": "https://i.ibb.co/9HvzJCVN/congerdesign-beetroot-3490809-1920-1.jpg"
+    },
+    {
+      "id": 40,
+      "title": "Cooking Oil",
+      "description": "Versatile cooking oil suitable for frying, sautéing, and various culinary applications.",
+      "category": "Vegetables",
+      "price": 4.99,
+      "discount": 9.33,
+      "stock": 10,
+      "image": "https://cdn.dummyjson.com/product-images/groceries/cooking-oil/thumbnail.webp"
+    },
+    {
+      "id": 41,
+      "title": "Cucumber",
+      "description": "Crisp and hydrating cucumbers, ideal for salads, snacks, or as a refreshing side.",
+      "category": "Vegetables",
+      "price": 1.49,
+      "discount": 0.16,
+      "stock": 84,
+      "image": "https://cdn.dummyjson.com/product-images/groceries/cucumber/thumbnail.webp"
+    },
+    {
+      "id": 42,
+      "title": "alexas-fotos-tomatoes",
+      "description": "Specially formulated dog food designed to provide essential nutrients for your canine companion.",
+      "category": "Vegetables",
+      "price": 10.99,
+      "discount": 10.27,
+      "stock": 71,
+      "image": "https://i.ibb.co/KxpbrP9r/alexas-fotos-tomatoes-1277845-1920.jpg"
+    },
+    {
+      "id": 43,
+      "title": "couleur-onion",
+      "description": "Fresh eggs, a versatile ingredient for baking, cooking, or breakfast.",
+      "category": "Vegetables",
+      "price": 2.99,
+      "discount": 11.05,
+      "stock": 9,
+      "image": "https://i.ibb.co/svcXjSgD/couleur-onion-3540502-1920.jpg"
+    },
+    {
+      "id": 44,
+      "title": "jackmac34-vegetables",
+      "description": "Quality fish steak, suitable for grilling, baking, or pan-searing.",
+      "category": "Vegetables",
+      "price": 14.99,
+      "discount": 4.23,
+      "stock": 74,
+      "image": "https://i.ibb.co/d0dn0tS1/jackmac34-vegetables-1067269-1920.jpg"
+    },
+    {
+      "id": 45,
+      "title": "Green Bell Pepper",
+      "description": "Fresh and vibrant green bell pepper, perfect for adding color and flavor to your dishes.",
+      "category": "Vegetables",
+      "price": 1.29,
+      "discount": 0.16,
+      "stock": 33,
+      "image": "https://cdn.dummyjson.com/product-images/groceries/green-bell-pepper/thumbnail.webp"
+    },
+    {
+      "id": 46,
+      "title": "Green Chili Pepper",
+      "description": "Spicy green chili pepper, ideal for adding heat to your favorite recipes.",
+      "category": "Vegetables",
+      "price": 0.99,
+      "discount": 1,
+      "stock": 3,
+      "image": "https://cdn.dummyjson.com/product-images/groceries/green-chili-pepper/thumbnail.webp"
+    },
+    {
+      "id": 47,
+      "title": "rycky21-vegetable",
+      "description": "Pure and natural honey in a convenient jar, perfect for sweetening beverages or drizzling over food.",
+      "category": "Vegetables",
+      "price": 6.99,
+      "discount": 14.4,
+      "stock": 34,
+      "image": "https://i.ibb.co/NdfBCMf4/rycky21-vegetable-2584412-1920.jpg"
+    },
+    {
+      "id": 48,
+      "title": "harvest",
+      "description": "Creamy and delicious ice cream, available in various flavors for a delightful treat.",
+      "category": "Vegetables",
+      "price": 5.49,
+      "discount": 8.69,
+      "stock": 27,
+      "image": "https://i.ibb.co/mVgTm4Qc/165106-harvest-4454745-1920.jpg"
+    },
+    {
+      "id": 49,
+      "title": "ulleo-cabbage",
+      "description": "Refreshing fruit juice, packed with vitamins and great for staying hydrated.",
+      "category": "Vegetables",
+      "price": 3.99,
+      "discount": 12.06,
+      "stock": 50,
+      "image": "https://i.ibb.co/b5DYxrys/ulleo-cabbage-3722517-1920.jpg"
+    },
+    {
+      "id": 50,
+      "title": "cracks-potatoes",
+      "description": "Nutrient-rich kiwi, perfect for snacking or adding a tropical twist to your dishes.",
+      "category": "Vegetables",
+      "price": 2.49,
+      "discount": 15.22,
+      "stock": 99,
+      "image": "https://i.ibb.co/fzyrBsSd/wounds-and-cracks-potatoes-411975-1920.jpg"
+    },
+    {
+      "id": 51,
+      "image": "https://i.ibb.co/jPDmnqMW/ritae-pumpkin-soup-4508015-1920.jpg",
+      "category": "Milk-Cream",
+      "price": 1500,
+      "title": "ritae-pumpkin-soup",
+      "discount": 5,
+      "stock": 10,
+      "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Mollitia asperiores facilis animi nobis, et minus odio doloribus necessitatibus unde atque harum reiciendis ut explicabo accusamus quasi laudantium pariatur veniam? Corrupti."
+    },
+    {
+      "id": 52,
+      "image": "https://i.ibb.co/6JFMCMWx/jillwellington-still-life-783353-1920.jpg",
+      "category": "Milk-Cream",
+      "price": 900,
+      "title": "jillwellington-still-life",
+      "discount": 30,
+      "stock": 52,
+      "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Mollitia asperiores facilis animi nobis, et minus odio doloribus necessitatibus unde atque harum reiciendis ut explicabo accusamus quasi laudantium pariatur veniam? Corrupti."
+    },
+    {
+      "id": 53,
+      "image": "https://i.ibb.co/ycNckrMN/jillwellington-strawberries-2550024-1920.jpg",
+      "category": "Milk-Cream",
+      "price": 1200,
+      "title": "jillwell-strawberries",
+      "discount": 8,
+      "stock": 3,
+      "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Mollitia asperiores facilis animi nobis, et minus odio doloribus necessitatibus unde atque harum reiciendis ut explicabo accusamus quasi laudantium pariatur veniam? Corrupti."
+    },
+    {
+      "id": 54,
+      "image": "https://i.ibb.co/MkY2kzKJ/ritae-strawberry-dessert-2191973-1920.jpg",
+      "category": "Milk-Cream",
+      "price": 300,
+      "title": "ritae-strawberry-dessert",
+      "discount": 20,
+      "stock": 15,
+      "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Mollitia asperiores facilis animi nobis, et minus odio doloribus necessitatibus unde atque harum reiciendis ut explicabo accusamus quasi laudantium pariatur veniam? Corrupti."
+    },
+    {
+      "id": 55,
+      "image": "https://i.ibb.co/xtSq4M08/arttower-milk-5938828-1920.jpg",
+      "category": "Milk-Cream",
+      "price": 300,
+      "title": "arttower-milk",
+      "discount": 3,
+      "stock": 2,
+      "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Mollitia asperiores facilis animi nobis, et minus odio doloribus necessitatibus unde atque harum reiciendis ut explicabo accusamus quasi laudantium pariatur veniam? Corrupti."
+    },
+    {
+      "id": 56,
+      "image": "https://i.ibb.co/ynKhq870/jillwellington-strawberries-2550021-1920.jpg",
+      "category": "Milk-Cream",
+      "price": 300,
+      "title": "jillwell-strawberries",
+      "discount": 9,
+      "stock": 22,
+      "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Mollitia asperiores facilis animi nobis, et minus odio doloribus necessitatibus unde atque harum reiciendis ut explicabo accusamus quasi laudantium pariatur veniam? Corrupti."
+    },
+    {
+      "id": 57,
+      "image": "https://i.ibb.co/SWJhKCP/ritae-caramel-1958358-1920.jpg",
+      "category": "Milk-Cream",
+      "price": 1600,
+      "title": "ritae-caramel",
+      "discount": 16,
+      "stock": 31,
+      "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Mollitia asperiores facilis animi nobis, et minus odio doloribus necessitatibus unde atque harum reiciendis ut explicabo accusamus quasi laudantium pariatur veniam? Corrupti."
+    },
+    {
+      "id": 58,
+      "image": "https://i.ibb.co/xkGKg12/ritae-ice-cream-3611698-1920.jpg",
+      "category": "Milk-Cream",
+      "price": 1600,
+      "title": "ritae-ice-cream",
+      "discount": 3,
+      "stock": 40,
+      "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Mollitia asperiores facilis animi nobis, et minus odio doloribus necessitatibus unde atque harum reiciendis ut explicabo accusamus quasi laudantium pariatur veniam? Corrupti."
+    }
+  ],
+  "wishlist": [
+    {
+      "userId": "NLpaEgA4rEYjPURSsOmalztGdRt2",
+      "productId": 7,
+      "payload": {
+        "id": 7,
+        "stock": 15,
+        "image": "https://i.ibb.co/hFZy4prj/analogicus-pear-3519397-1920.jpg",
+        "title": "analogicus-pear",
+        "price": 9.99,
+        "discount": 10
+      },
+      "id": 13
+    },
+    {
+      "userId": "NLpaEgA4rEYjPURSsOmalztGdRt2",
+      "productId": 8,
+      "payload": {
+        "id": 8,
+        "stock": 5,
+        "image": "https://i.ibb.co/8gcPNHC5/punkaset-watermelon-551235-1920.jpg",
+        "title": "punkaset-watermelon",
+        "price": 10.99,
+        "discount": 10
+      },
+      "id": 14
+    },
+    {
+      "userId": "NLpaEgA4rEYjPURSsOmalztGdRt2",
+      "productId": 44,
+      "payload": {
+        "id": 44,
+        "stock": 74,
+        "image": "https://i.ibb.co/d0dn0tS1/jackmac34-vegetables-1067269-1920.jpg",
+        "title": "jackmac34-vegetables",
+        "price": 14.99,
+        "discount": 4.23
+      },
+      "id": 17
+    },
+    {
+      "userId": "NLpaEgA4rEYjPURSsOmalztGdRt2",
+      "productId": 56,
+      "payload": {
+        "id": 56,
+        "stock": 22,
+        "image": "https://i.ibb.co/ynKhq870/jillwellington-strawberries-2550021-1920.jpg",
+        "title": "jillwell-strawberries",
+        "price": 300,
+        "discount": 9
+      },
+      "id": 18
+    },
+    {
+      "userId": "7vM2xMi6zlQYVf3RRATb5ehDnGw2",
+      "productId": 4,
+      "payload": {
+        "id": 4,
+        "stock": 3,
+        "image": "https://i.ibb.co/MyvRKV1N/iwaro-avocado-2351191-1920.jpg",
+        "title": "iwaro-avocado",
+        "price": 15.99,
+        "discount": 10
+      },
+      "id": 20
+    },
+    {
+      "userId": "7vM2xMi6zlQYVf3RRATb5ehDnGw2",
+      "productId": 2,
+      "payload": {
+        "id": 2,
+        "stock": 30,
+        "image": "https://i.ibb.co/Gf7R4tSN/varintorn-dragon-fruit-2121292-1920.jpg",
+        "title": "varintorn-dragon-fruit",
+        "price": 22.3,
+        "discount": 10
+      },
+      "id": 21
+    }
+  ],
+  "order": [
+    {
+      "userId": "NLpaEgA4rEYjPURSsOmalztGdRt2",
+      "items": [
+        {
+          "id": 4,
+          "stock": 3,
+          "image": "https://i.ibb.co/MyvRKV1N/iwaro-avocado-2351191-1920.jpg",
+          "title": "iwaro-avocado",
+          "finalPrice": 14.391,
+          "quantity": 1
+        },
+        {
+          "id": 3,
+          "stock": 20,
+          "image": "https://i.ibb.co/HfCrF8tH/couleur-apricots-2523272-1920.jpg",
+          "title": "couleur-apricots",
+          "finalPrice": 50.391000000000005,
+          "quantity": 1
+        }
+      ],
+      "total": 84.78200000000001,
+      "timeStamp": "2026-05-05T11:54:53.562Z",
+      "id": 1
+    },
+    {
+      "userId": "7vM2xMi6zlQYVf3RRATb5ehDnGw2",
+      "items": [
+        {
+          "id": 4,
+          "stock": 3,
+          "image": "https://i.ibb.co/MyvRKV1N/iwaro-avocado-2351191-1920.jpg",
+          "title": "iwaro-avocado",
+          "finalPrice": 14.391,
+          "quantity": 3
+        },
+        {
+          "id": 8,
+          "stock": 5,
+          "image": "https://i.ibb.co/8gcPNHC5/punkaset-watermelon-551235-1920.jpg",
+          "title": "punkaset-watermelon",
+          "finalPrice": 9.891,
+          "quantity": 3
+        },
+        {
+          "id": 7,
+          "stock": 15,
+          "image": "https://i.ibb.co/hFZy4prj/analogicus-pear-3519397-1920.jpg",
+          "title": "analogicus-pear",
+          "finalPrice": 8.991,
+          "quantity": 2
+        }
+      ],
+      "total": 110.828,
+      "timeStamp": "2026-05-06T14:02:47.168Z",
+      "id": 2
+    },
+    {
+      "userId": "7vM2xMi6zlQYVf3RRATb5ehDnGw2",
+      "items": [
+        {
+          "id": 17,
+          "stock": 25,
+          "image": "https://i.ibb.co/sv9g8tWh/daria-yakovleva-plums-1898196-1920.jpg",
+          "title": "daria-yakovleva-plums",
+          "finalPrice": 35.991,
+          "quantity": 3
+        },
+        {
+          "id": 11,
+          "stock": 8,
+          "image": "https://i.ibb.co/6RdjBfq7/noname-13-fruit-4637398-1920.jpg",
+          "title": "noname-13-fruit",
+          "finalPrice": 98.1,
+          "quantity": 1
+        },
+        {
+          "id": 14,
+          "stock": 22,
+          "image": "https://i.ibb.co/G468Wjm0/couleur-berries-1493905-1920.jpg",
+          "title": "couleur-berries",
+          "finalPrice": 899.991,
+          "quantity": 1
+        }
+      ],
+      "total": 1126.0639999999999,
+      "timeStamp": "2026-05-06T14:07:26.497Z",
+      "id": 3
+    }
+  ]
+}
